@@ -55,42 +55,42 @@
         acute_a: acute_a {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp LS(U) &kp PLUS &kp N0 &kp N0 &kp E &kp N1 &kp RET>;
+            bindings = <&kp LS(LC(U)) &kp N0 &kp N0 &kp E &kp N1 &kp RET>;
             label = "ACUTE_A";
         };
 
         acute_e: acute_e {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp LS(U) &kp PLUS &kp N0 &kp N0 &kp E &kp N9 &kp RET>;
+            bindings = <&kp LS(LC(U)) &kp N0 &kp N0 &kp E &kp N9 &kp RET>;
             label = "ACUTE_E";
         };
 
         acute_i: acute_i {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp LS(U) &kp PLUS &kp N0 &kp N0 &kp E &kp D &kp RET>;
+            bindings = <&kp LS(LC(U)) &kp N0 &kp N0 &kp E &kp D &kp RET>;
             label = "ACUTE_I";
         };
 
         acute_o: acute_o {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp LS(U) &kp PLUS &kp N0 &kp N0 &kp F &kp N3 &kp RET>;
+            bindings = <&kp LS(LC(U)) &kp N0 &kp N0 &kp F &kp N3 &kp RET>;
             label = "ACUTE_O";
         };
 
         acute_u: acute_u {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp LS(U) &kp PLUS &kp N0 &kp N0 &kp F &kp A &kp RET>;
+            bindings = <&kp LS(LC(U)) &kp N0 &kp N0 &kp F &kp A &kp RET>;
             label = "ACUTE_U";
         };
 
         cedilla_c: cedilla_c {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp LS(U) &kp PLUS &kp N0 &kp N0 &kp E &kp N7 &kp RET>;
+            bindings = <&kp LS(LC(U)) &kp N0 &kp N0 &kp E &kp N7 &kp RET>;
             label = "CEDILLA_C";
         };
 
@@ -99,35 +99,35 @@
         grave_a: grave_a {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp LS(U) &kp PLUS &kp N0 &kp N0 &kp E &kp N0 &kp RET>;
+            bindings = <&kp LS(LC(U)) &kp N0 &kp N0 &kp E &kp N0 &kp RET>;
             label = "GRAVE_A";
         };
 
         grave_e: grave_e {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp LS(U) &kp PLUS &kp N0 &kp N0 &kp E &kp N8 &kp RET>;
+            bindings = <&kp LS(LC(U)) &kp N0 &kp N0 &kp E &kp N8 &kp RET>;
             label = "GRAVE_E";
         };
 
         grave_i: grave_i {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp LS(U) &kp PLUS &kp N0 &kp N0 &kp E &kp C &kp RET>;
+            bindings = <&kp LS(LC(U)) &kp N0 &kp N0 &kp E &kp C &kp RET>;
             label = "GRAVE_I";
         };
 
         grave_o: grave_o {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp LS(U) &kp PLUS &kp N0 &kp N0 &kp F &kp N2 &kp RET>;
+            bindings = <&kp LS(LC(U)) &kp N0 &kp N0 &kp F &kp N2 &kp RET>;
             label = "GRAVE_O";
         };
 
         grave_u: grave_u {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp LS(U) &kp PLUS &kp N0 &kp N0 &kp F &kp N9 &kp RET>;
+            bindings = <&kp LS(LC(U)) &kp N0 &kp N0 &kp F &kp N9 &kp RET>;
             label = "GRAVE_U";
         };
 
@@ -136,14 +136,14 @@
         tilde_a: tilde_a {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp LS(U) &kp PLUS &kp N0 &kp N0 &kp E &kp N3 &kp RET>;
+            bindings = <&kp LS(LC(U)) &kp N0 &kp N0 &kp E &kp N3 &kp RET>;
             label = "TILDE_A";
         };
 
         tilde_o: tilde_o {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp LS(U) &kp PLUS &kp N0 &kp N0 &kp F &kp N5 &kp RET>;
+            bindings = <&kp LS(LC(U)) &kp N0 &kp N0 &kp F &kp N5 &kp RET>;
             label = "TILDE_O";
         };
 
@@ -152,35 +152,35 @@
         circ_a: circ_a {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp LS(U) &kp PLUS &kp N0 &kp N0 &kp E &kp N2 &kp RET>;
+            bindings = <&kp LS(LC(U)) &kp N0 &kp N0 &kp E &kp N2 &kp RET>;
             label = "CIRC_A";
         };
 
         circ_e: circ_e {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp LS(U) &kp PLUS &kp N0 &kp N0 &kp E &kp A &kp RET>;
+            bindings = <&kp LS(LC(U)) &kp N0 &kp N0 &kp E &kp A &kp RET>;
             label = "CIRC_E";
         };
 
         circ_i: circ_i {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp LS(U) &kp PLUS &kp N0 &kp N0 &kp E &kp E &kp RET>;
+            bindings = <&kp LS(LC(U)) &kp N0 &kp N0 &kp E &kp E &kp RET>;
             label = "CIRC_I";
         };
 
         circ_o: circ_o {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp LS(U) &kp PLUS &kp N0 &kp N0 &kp F &kp N4 &kp RET>;
+            bindings = <&kp LS(LC(U)) &kp N0 &kp N0 &kp F &kp N4 &kp RET>;
             label = "CIRC_O";
         };
 
         circ_u: circ_u {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp LS(U) &kp PLUS &kp N0 &kp N0 &kp F &kp B &kp RET>;
+            bindings = <&kp LS(LC(U)) &kp N0 &kp N0 &kp F &kp B &kp RET>;
             label = "CIRC_U";
         };
     };
@@ -217,8 +217,8 @@
 &kp F1     &kp F2    &kp F3  &kp F4  &kp F5  &kp F6                                  &kp F7    &kp F8         &kp F9        &kp F10                    &kp F11        &kp F12
 &kp GRAVE  &kp AT    &kp N7  &kp N8  &kp N9  &kp MINUS                               &kp LPAR  &kp RPAR       &kp HASH      &kp UNDER                  &kp CARET      &trans
 &trans     &kp EXCL  &kp N4  &kp N5  &kp N6  &kp PLUS                                &kp LBRC  &kp RBRC       &kp ASTERISK  &kp DOLLAR                 &kp PIPE       &trans
-&trans     &kp N0    &kp N1  &kp N2  &kp N3  &kp EQUAL  &trans    &kp K_LOCK         &kp LBKT  &kp RBKT       &kp PERCENT   &kp AMPERSAND              &kp BACKSLASH  &trans
-                     &trans  &trans  &trans  &trans     &trans    &kp LG(LA(SPACE))  &trans    &kp RIGHT_ALT  &kp C_MENU    &kp RS(RA(RC(RIGHT_GUI)))
+&trans     &kp N0    &kp N1  &kp N2  &kp N3  &kp EQUAL  &trans    &trans             &kp LBKT  &kp RBKT       &kp PERCENT   &kp AMPERSAND              &kp BACKSLASH  &trans
+                     &trans  &trans  &trans  &trans     &trans    &kp LG(LA(SPACE))  &trans    &kp RIGHT_ALT  &kp K_MENU    &kp RS(RA(RC(RIGHT_GUI)))
             >;
 
             sensor-bindings =
@@ -272,44 +272,44 @@
         accent_agudo_layer {
             display-name = "agudo";
             bindings = <
-&trans  &trans    &trans  &trans      &trans  &trans                    &trans  &trans    &trans    &trans    &trans  &trans
-&trans  &trans    &trans  &acute_e    &trans  &trans                    &trans  &acute_u  &acute_i  &acute_o  &trans  &trans
-&trans  &acute_a  &trans  &trans      &trans  &trans                    &trans  &trans    &trans    &trans    &trans  &trans
-&trans  &trans    &trans  &cedilla_c  &trans  &trans  &trans    &trans  &trans  &trans    &trans    &trans    &trans  &trans
-                  &trans  &trans      &trans  &trans  &trans    &trans  &trans  &trans    &trans    &trans
+&trans  &trans    &trans  &trans      &trans  &trans                     &trans  &trans    &trans    &trans    &trans  &trans
+&trans  &trans    &trans  &acute_e    &trans  &trans                     &trans  &acute_u  &acute_i  &acute_o  &trans  &trans
+&trans  &acute_a  &trans  &trans      &trans  &trans                     &trans  &trans    &trans    &trans    &trans  &kp SQT
+&trans  &trans    &trans  &cedilla_c  &trans  &trans  &trans    &trans   &trans  &trans    &trans    &trans    &trans  &trans
+                  &trans  &trans      &trans  &trans  &trans    &kp SQT  &trans  &trans    &trans    &trans
             >;
         };
 
         accent_grave_layer {
             display-name = "grave";
             bindings = <
-&trans  &trans    &trans  &trans    &trans  &trans                    &trans  &trans    &trans    &trans    &trans  &trans
-&trans  &trans    &trans  &grave_e  &trans  &trans                    &trans  &grave_u  &grave_i  &grave_o  &trans  &trans
-&trans  &grave_a  &trans  &trans    &trans  &trans                    &trans  &trans    &trans    &trans    &trans  &trans
-&trans  &trans    &trans  &trans    &trans  &trans  &trans    &trans  &trans  &trans    &trans    &trans    &trans  &trans
-                  &trans  &trans    &trans  &trans  &trans    &trans  &trans  &trans    &trans    &trans
+&kp GRAVE  &trans    &trans  &trans    &trans  &trans                       &trans  &trans    &trans    &trans    &trans  &trans
+&trans     &trans    &trans  &grave_e  &trans  &trans                       &trans  &grave_u  &grave_i  &grave_o  &trans  &trans
+&trans     &grave_a  &trans  &trans    &trans  &trans                       &trans  &trans    &trans    &trans    &trans  &trans
+&trans     &trans    &trans  &trans    &trans  &trans  &trans    &trans     &trans  &trans    &trans    &trans    &trans  &trans
+                     &trans  &trans    &trans  &trans  &trans    &kp GRAVE  &trans  &trans    &trans    &trans
             >;
         };
 
         accent_til_layer {
             display-name = "til";
             bindings = <
-&trans  &trans    &trans  &trans  &trans  &trans                    &trans  &trans  &trans  &trans    &trans  &trans
-&trans  &trans    &trans  &trans  &trans  &trans                    &trans  &trans  &trans  &tilde_o  &trans  &trans
-&trans  &tilde_a  &trans  &trans  &trans  &trans                    &trans  &trans  &trans  &trans    &trans  &trans
-&trans  &trans    &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans    &trans  &trans
-                  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans
+&kp TILDE  &trans    &trans  &trans  &trans  &trans                       &trans  &trans  &trans  &trans    &trans  &trans
+&trans     &trans    &trans  &trans  &trans  &trans                       &trans  &trans  &trans  &tilde_o  &trans  &trans
+&trans     &tilde_a  &trans  &trans  &trans  &trans                       &trans  &trans  &trans  &trans    &trans  &trans
+&trans     &trans    &trans  &trans  &trans  &trans  &trans    &trans     &trans  &trans  &trans  &trans    &trans  &trans
+                     &trans  &trans  &trans  &trans  &trans    &kp TILDE  &trans  &trans  &trans  &trans
             >;
         };
 
         accent_circ_layer {
             display-name = "circ";
             bindings = <
-&trans  &trans   &trans  &trans   &trans  &trans                    &trans  &trans   &trans   &trans   &trans  &trans
-&trans  &trans   &trans  &circ_e  &trans  &trans                    &trans  &circ_u  &circ_i  &circ_o  &trans  &trans
-&trans  &circ_a  &trans  &trans   &trans  &trans                    &trans  &trans   &trans   &trans   &trans  &trans
-&trans  &trans   &trans  &trans   &trans  &trans  &trans    &trans  &trans  &trans   &trans   &trans   &trans  &trans
-                 &trans  &trans   &trans  &trans  &trans    &trans  &trans  &trans   &trans   &trans
+&trans  &trans   &trans  &trans   &trans  &trans                       &kp CARET  &trans   &trans   &trans   &trans  &trans
+&trans  &trans   &trans  &circ_e  &trans  &trans                       &trans     &circ_u  &circ_i  &circ_o  &trans  &trans
+&trans  &circ_a  &trans  &trans   &trans  &trans                       &trans     &trans   &trans   &trans   &trans  &trans
+&trans  &trans   &trans  &trans   &trans  &trans  &trans    &trans     &trans     &trans   &trans   &trans   &trans  &trans
+                 &trans  &trans   &trans  &trans  &trans    &kp CARET  &trans     &trans   &trans   &trans
             >;
         };
     };
