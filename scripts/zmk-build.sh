@@ -1,24 +1,8 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-resolve_image() {
-  if [[ -n "${ZMK_DOCKER_IMAGE:-}" ]]; then
-    echo "$ZMK_DOCKER_IMAGE"
-    return
-  fi
-  for candidate in \
-    "zmkfirmware/zmk-build-arm:stable" \
-    "docker-hub.tw.ee/zmkfirmware/zmk-build-arm:stable"; do
-    if docker image inspect "$candidate" >/dev/null 2>&1; then
-      echo "$candidate"
-      return
-    fi
-  done
-  echo "zmkfirmware/zmk-build-arm:stable"
-}
-
 REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
-IMAGE=""
+IMAGE="${ZMK_DOCKER_IMAGE:-zmkfirmware/zmk-build-arm:stable}"
 VOLUME="${ZMK_CACHE_VOLUME:-zmk-config-west-cache}"
 BOARD="${ZMK_BOARD:-nice_nano//zmk}"
 RELEASE_TAG="${ZMK_RELEASE_TAG:-latest-build}"
@@ -417,7 +401,6 @@ PY
 
 if [[ "$PUBLISH_ONLY" -eq 0 ]]; then
   ensure_docker
-  IMAGE="$(resolve_image)"
   mkdir -p "$FIRMWARE_DIR"
   docker volume inspect "$VOLUME" >/dev/null 2>&1 || docker volume create "$VOLUME" >/dev/null
 

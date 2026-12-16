@@ -6,7 +6,7 @@ Personal [ZMK Firmware](https://zmk.dev/) configuration for a split Sofle keyboa
 
 - **Board:** `nice_nano//zmk` (`sofle_left` and `sofle_right` shields in `build.yaml`)
 - **Rotary encoders:** Enabled via `CONFIG_EC11=y` and `CONFIG_EC11_TRIGGER_GLOBAL_THREAD=y`
-- **RGB underglow:** Enabled via `CONFIG_ZMK_RGB_UNDERGLOW=y`
+- **RGB underglow:** Disabled by default (`CONFIG_ZMK_RGB_UNDERGLOW=y` is commented out in `config/sofle.conf`)
 - **Mouse pointing and scrolling:** Enabled via `CONFIG_ZMK_POINTING=y`
 - **Bluetooth:** TX power raised to +8 dBm (`CONFIG_BT_CTLR_TX_PWR_PLUS_8=y`) with experimental BLE connections (`CONFIG_ZMK_BLE_EXPERIMENTAL_CONN=y`)
 - **OLED display:** Disabled by default (`CONFIG_ZMK_DISPLAY=y` is commented out in `config/sofle.conf`)
@@ -99,6 +99,10 @@ You can flash the `.uf2` files in either of two ways:
 
 - **USB copy from a computer:** Connect one keyboard half over USB, double-tap its reset button to mount the `NICENANO` bootloader drive, and copy `sofle_left.uf2` or `sofle_right.uf2` onto the drive. Repeat for the other half.
 - **From an Android phone:** Use the companion [ZMK Flasher](https://github.com/LewAndrade/zmk-flasher) Android app to download published releases from this repository and flash each half directly over USB-C.
+
+## Visual keymap editor (Doom Emacs)
+
+This repository pairs with a custom visual Sofle keymap editor ([my-zmk-keymap.el](https://github.com/LewAndrade/dotfiles/blob/main/doom/.config/doom/lisp/my-zmk-keymap.el)) in [LewAndrade/dotfiles](https://github.com/LewAndrade/dotfiles) that renders the split layout as interactive Everforest SVGs and runs `scripts/zmk-build.sh` directly from Emacs.
 
 ## Contribute
 
